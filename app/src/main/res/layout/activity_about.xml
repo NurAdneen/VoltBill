@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F7F1"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- App Name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ABOUT VOLTBILL"
+            android:textColor="#355E46"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Student Picture -->
+        <ImageView
+            android:id="@+id/imgStudent"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@drawable/student_photo"
+            android:scaleType="centerCrop"
+            android:contentDescription="Student picture"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Student Name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nur Adneen binti Zulkifli"
+            android:textColor="#263B2D"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Student Information -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Student ID: 2024428488"
+            android:textColor="#455B4B"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:padding="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Course: Bachelor of Computer Science (Hons.) Netcentric Computing"
+            android:textColor="#455B4B"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:padding="6dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- GitHub Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GitHub Profile"
+            android:textColor="#263B2D"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvGithub"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="https://github.com/NurAdneen"
+            android:textColor="#26734D"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:autoLink="none"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginBottom="24dp" />
+
+        <!-- How to Use -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HOW TO USE VOLTBILL"
+            android:textColor="#355E46"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Select the electricity bill month.&#10;&#10;2. Enter the electricity usage in kWh (1–1000).&#10;&#10;3. Set the rebate percentage (0–5%).&#10;&#10;4. Tap Calculate to calculate the total charges and final cost.&#10;&#10;5. Tap Save to store the bill information.&#10;&#10;6. Tap History to view previously saved bills.&#10;&#10;7. Select a saved bill to view, edit or delete its details."
+            android:textColor="#455B4B"
+            android:textSize="15sp"
+            android:lineSpacingExtra="5dp"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Copyright -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 VoltBill. All Rights Reserved."
+            android:textColor="#718176"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/btnBackAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:textAllCaps="false"
+            android:backgroundTint="#64866B"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+</ScrollView>
