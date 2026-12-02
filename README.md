@@ -1,4 +1,4 @@
-# VoltBill – Monthly Electricity Bill Estimator
+# VoltBill (Monthly Electricity Bill Estimator)
 
 ## Project Description
 VoltBill is an Android mobile application developed to estimate monthly electricity bills based on electricity consumption and rebate percentage.
